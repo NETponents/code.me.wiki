@@ -1,5 +1,5 @@
 #/api
-Method: Get
+Method: get
 
 Returns:
 
